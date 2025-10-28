@@ -1,0 +1,137 @@
+exp 1 
+
+
+N=input("Enter the No. of cells: ");
+i0 = N-1
+n=input("Enter the pathloss: ");
+SIR=((sqrt(3*N)^n)/i0)
+dB=10*log10(SIR)
+
+
+exp 2 
+
+#To study capacity of mobile system
+r=input("Enter the radius: ");
+ac=2.598*r*r;
+disp(ac)
+Tc=input("Enter the total number of channels: ");
+#for a small cluster size
+d1=input("Enter number of cells: ");
+c1=Tc/d1;
+disp(c1)
+S1=input("Enter number of cells in system: ");
+Sc1=S1*c1;
+disp("System small cell capacity: ");
+disp(Sc1)
+#For large cluster size 
+d2=input("Enter number of cells: ");
+c2=Tc/d2;
+disp(c2)
+S2=input("Enter the total number of cells in system: ")
+Sc2=S2*c2
+disp("system Capacity: ")
+disp(Sc2)
+if(Sc1>Sc2)
+     disp("Capacity increase with decreases in the cluster s: ")
+else
+     disp("Capacity decreases with increase in cluster s: ")
+end
+
+
+EXP 3 
+
+#For Three Sector 
+N=4;
+n=4;
+Q=sqrt(3*N)
+CI=(1/Q^-n+(Q+0.7)^-n)
+
+N=7;
+n=4;
+Q=sqrt(3*N)
+CI=(1/Q^-n+(Q+0.7)^-n)
+disp('As N increases S/I ratio increases')
+
+#for Six sector 
+N=4;
+n=4;
+Q=sqrt(3*N)
+CI=1/(Q+0.7)^-n
+
+N=7;
+n=4;
+Q=sqrt(3*N)
+CI=1/(Q+0.7)^-n
+disp("Sectoring increases S/I ratio increases")
+
+
+
+EXP 4 
+
+clc;
+clear all;
+close all;
+do=100;
+po=0.01;
+pt=50;
+plofdo=10.*log10(po);
+for n=2:0.5:4;
+     for d=100:50:2000;
+         pl=plofdo+10.*n.*log10(d./do)
+         pt=10*log10(pt);
+         pr=pt-pl
+         hold on
+         disp(pr)
+         plot(d,pr,'*')
+     end
+end
+disp("conclusion as distance and path loss exponent increases ")
+
+
+
+
+
+EXP 5 
+
+
+v = input("Enter velocity (n/s):  ");
+f = input("Enter frequency (Hz): ");
+
+c = 3e8
+lambda = c / f;
+fd = v / lambda;
+Bd = 2 * fd;
+Tc = 0.493 / fd;
+
+fprintf("")
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+EXP 6 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
